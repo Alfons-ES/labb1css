@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>labb 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CSS-ramverk</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="index.html">Hem</a>
+                <a class="nav-link active" href="bootstrap.html">Bootstrap</a>
+                <a class="nav-link" href="bulma.html">Bulma</a>
+                <a class="nav-link" href="publicering.html">Publicering</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1>Bootstrap 5</h1>
+        <p>För denna undersida har jag använt Bootstrap 5. Jag tänkte först använda Bootstrap 6 som nyligen kommit men
+            den var i alpha stadiet med mycket bugger så jag landade i att köra med 5.</p>
+        <a class="nav-link" href="https://getbootstrap.com/"><strong>Här är Bootstraps hemsida</strong></a>
+        <hr>
+        <p>Jag skulle inte kunna säga att jag kan utvärdera ramverket ännu med tanke på hur lite jag använt det, men så
+            länge känns det bra och det är väldigt praktiskt. Jag försår dock vad som menas med att man direkt ser att
+            en sida är i bootstrap då det verkar väldigt skönt men att det ger EN look.</p>
+        <hr>
+        <table class="table table-dark">
+            <thead>
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">Svenska</th>
+                    <th scope="col">Tyska</th>
+                    <th scope="col">Engelska</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">1</th>
+                    <td>Ett</td>
+                    <td>Eins</td>
+                    <td>One</td>
+                </tr>
+                <tr>
+                    <th scope="row">2</th>
+                    <td>Två</td>
+                    <td>Zwei</td>
+                    <td>Two</td>
+                </tr>
+                <tr>
+                    <th scope="row">3</th>
+                    <td>Tre</td>
+                    <td>Drei</td>
+                    <td>Three</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr>
+        <form>
+            <div class="form-group">
+                <label for="exampleInputEmail1"></label>
+                <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                    placeholder="Enter email">
+                <small id="emailHelp" class="form-text text-muted">Den här mailen KOMMER att delas med alla.</small>
+            </div>
+            <div class="form-group">
+                <label for="exampleInputPassword1"></label>
+                <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
+            </div>
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                <label class="form-check-label" for="exampleCheck1">Här kan man klicka</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </main>
+</body>
+
+</html>
